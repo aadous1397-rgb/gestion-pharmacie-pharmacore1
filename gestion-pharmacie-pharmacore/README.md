@@ -11,11 +11,11 @@ Application desktop Java (Swing + FlatLaf) de gestion de pharmacie connectée à
 - **Administration & Sauvegarde** : gestion des clients, fournisseurs, utilisateurs et exportation de sauvegarde `.SQL`.
 
 ## Stack technique
-- **Langage & UI** : Java, Swing, FlatLaf (`FlatLightLaf`)
+- **Langage & UI** : Java, Swing, FlatLaf (`FlatDarkLaf`)
 - **Base de données** : MySQL (JDBC)
 - **Outils** : IntelliJ IDEA, Git & GitHub
 
 ## Installation rapide
 1. Cloner le dépôt :
    ```bash
-   git clone [https://github.com/aadous1397-rgb/gestion-pharmacie-pharmacore.git](https://github.com/aadous1397-rgb/gestion-pharmacie-pharmacore.git)
+   git clone [https://github.com/aadous1397-rgb/gestion-pharmacie-pharmacore1.git])
